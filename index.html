@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main_container">
+  <div class="calculator">
+    <h1>Simple Calculator</h1>
+    <input type="number" id="firstNo" placeholder="Enter Your First No.">
+    <input type="number" id="secondNo" placeholder="Enter Your Second No.">
+
+    <div class="buttons">
+      <button onclick="add()">+</button>
+      <button onclick="subtract()">-</button>
+      <button onclick="multiply()">×</button>
+      <button onclick="divide()">÷</button>
+      <button onclick="square()">x²</button>
+      <button onclick="cube()">x³</button>
+    </div>
+
+    <h2>Answer: <span id="answer">0</span></h2>
+  </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
+
+
